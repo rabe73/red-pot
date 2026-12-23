@@ -34,19 +34,49 @@ creata.</p>
       <td>Aggiungere articoli a voce</td>
       <td>No, se il dispositivo elabora la dettatura in locale</td></tr>
   <tr><td>Posizione</td>
-      <td>Promemoria all'ingresso di un supermercato</td>
-      <td>No — la valutazione avviene sul dispositivo</td></tr>
+      <td>Promemoria all'ingresso di un supermercato; disattivato finché non lo attiva lei</td>
+      <td>Solo come domanda a Mappe di Apple: quali negozi ci sono nei dintorni</td></tr>
+  <tr><td>Movimento e fitness</td>
+      <td>Distinguere se entra nel negozio o se passa soltanto in treno o in auto</td>
+      <td>No</td></tr>
   <tr><td>Fotocamera</td>
-      <td>Acquisire lo scontrino</td>
+      <td>Acquisire scontrini e volantini</td>
       <td>No — il riconoscimento avviene sul dispositivo</td></tr>
   <tr><td>Contatti</td>
-      <td>Invitare i membri della famiglia</td>
+      <td>Completare i nomi dei membri della famiglia durante la digitazione</td>
       <td>No</td></tr>
+  <tr><td>Calendario (solo aggiunta)</td>
+      <td>Inserire nel suo calendario un evento che organizza</td>
+      <td>No — Red Pot non legge il suo calendario</td></tr>
+  <tr><td>Foto (selezione)</td>
+      <td>Leggere uno scontrino o un volantino già fotografato; aggiungere foto a un evento</td>
+      <td>Scontrino e volantino no; di un evento solo le foto scelte, nell'iCloud di chi organizza</td></tr>
 </table>
 </div>
 
 <p>Tutte le autorizzazioni sono facoltative. L'app resta pienamente utilizzabile
 senza di esse; voce e scansione sono scorciatoie, non presupposti.</p>
+
+<h2>Eventi</h2>
+
+<p>Quando lei organizza un evento, questo si trova nel suo iCloud e viene
+condiviso con le persone che invita — come una famiglia condivisa. Le foto
+occupano il suo spazio iCloud. Il fornitore non ne vede niente.</p>
+
+<p>Gli invitati possono indicare le proprie intolleranze; chi organizza può
+inserirle anche per chi non ha l'app. Vengono contate <strong>senza
+nome</strong> e cancellate dopo l'evento. In un gruppo piccolo si può comunque
+indovinare chi ha indicato che cosa; l'app lo dice nella stessa schermata.</p>
+
+<p><strong>La pagina web per gli invitati senza dispositivo Apple.</strong> Se
+chi organizza condivide un evento in questo modo, il suo dispositivo scrive una
+copia cifrata — occasione, data, portate, compiti, chi porta che cosa e le foto
+più recenti; nessuna lista degli invitati, nessun commento, nessuna intolleranza
+— nel database pubblico CloudKit di Apple. La chiave si trova solo nel link, dopo
+il «#», e non viene mai trasmessa a red-pot.de. Chi apre il link carica la copia
+da Apple e la decifra nel proprio browser; Apple e red-pot.de vengono così a
+conoscere l'indirizzo IP, ma non il contenuto. Chi organizza può ritirare la
+copia in qualsiasi momento o invalidare tutti i link in una volta.</p>
 
 <h2>Nessuna connessione verso l'esterno</h2>
 
@@ -61,7 +91,8 @@ né nucleo familiare, né lista della spesa, né dispensa, né posizione. Il suo
 browser aveva comunque caricato la stessa pagina pochi secondi prima.</p>
 
 <p>Ciò che per il resto lascia il dispositivo va esclusivamente ad Apple: la sincronizzazione
-tramite il suo iCloud e, se il suo dispositivo non elabora la dettatura in
+tramite il suo iCloud, la ricerca di negozi intorno a lei se ha attivato il
+promemoria al supermercato, e, se il suo dispositivo non elabora la dettatura in
 locale, il riconoscimento vocale. Per questo vale l'informativa privacy di
 Apple.</p>
 

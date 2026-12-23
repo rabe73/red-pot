@@ -34,20 +34,50 @@ membre qui a créé ce foyer.</p>
       <td>Saisir des articles à la voix</td>
       <td>Non, si l'appareil traite la dictée localement</td></tr>
   <tr><td>Localisation</td>
-      <td>Rappel à l'entrée d'un supermarché</td>
-      <td>Non — l'évaluation se fait sur l'appareil</td></tr>
+      <td>Rappel à l'entrée d'un supermarché ; désactivé tant que vous ne l'activez pas</td>
+      <td>Uniquement comme question à Plans (Apple) : quels magasins y a-t-il aux alentours</td></tr>
+  <tr><td>Mouvements et forme</td>
+      <td>Distinguer l'entrée dans un magasin d'un simple passage en train ou en voiture</td>
+      <td>Non</td></tr>
   <tr><td>Appareil photo</td>
-      <td>Saisir un ticket de caisse</td>
+      <td>Saisir des tickets de caisse et des prospectus</td>
       <td>Non — la reconnaissance se fait sur l'appareil</td></tr>
   <tr><td>Contacts</td>
-      <td>Inviter les membres du foyer</td>
+      <td>Compléter les noms des membres du foyer pendant la saisie</td>
       <td>Non</td></tr>
+  <tr><td>Calendrier (ajout seulement)</td>
+      <td>Inscrire dans votre calendrier un événement que vous organisez</td>
+      <td>Non — Red Pot ne lit pas votre calendrier</td></tr>
+  <tr><td>Photos (sélection)</td>
+      <td>Lire un ticket de caisse ou un prospectus déjà photographié ; ajouter des photos à un événement</td>
+      <td>Ticket et prospectus : non ; photos d'événement : seulement celles choisies, dans l'iCloud de l'hôte</td></tr>
 </table>
 </div>
 
 <p>Toutes les autorisations sont facultatives. L'application reste pleinement
 utilisable sans elles ; la voix et le scan sont des raccourcis, pas des
 conditions.</p>
+
+<h2>Événements</h2>
+
+<p>Lorsque vous organisez un événement, il se trouve dans votre iCloud et il est
+partagé avec les personnes que vous invitez — comme un foyer partagé. Les photos
+occupent votre espace de stockage iCloud. L'éditeur n'en voit rien.</p>
+
+<p>Les invités peuvent indiquer leurs intolérances ; l'hôte peut aussi les saisir
+pour les invités qui n'ont pas l'application. Elles sont comptées <strong>sans
+nom</strong> et supprimées après l'événement. Dans un petit groupe, on peut tout
+de même deviner qui a indiqué quoi ; l'application le dit sur le même écran.</p>
+
+<p><strong>La page web pour les invités sans appareil Apple.</strong> Si l'hôte
+partage un événement de cette façon, son appareil écrit une copie chiffrée —
+occasion, date, plats, tâches, qui apporte quoi et les photos les plus récentes ;
+ni liste des invités, ni commentaires, ni intolérances — dans la base de données
+CloudKit publique d'Apple. La clé figure uniquement dans le lien, après le « # »,
+et n'est jamais transmise à red-pot.de. Qui ouvre le lien charge la copie depuis
+Apple et la déchiffre dans son propre navigateur ; Apple et red-pot.de apprennent
+alors l'adresse IP, mais pas le contenu. L'hôte peut à tout moment retirer la
+copie ou invalider tous les liens d'un coup.</p>
 
 <h2>Aucune connexion vers l'extérieur</h2>
 
@@ -63,7 +93,8 @@ Votre navigateur avait de toute façon chargé la même page quelques secondes p
 tôt.</p>
 
 <p>Ce qui quitte par ailleurs l'appareil va exclusivement chez Apple : la synchronisation via
-votre propre iCloud et, si votre appareil ne traite pas la dictée localement, la
+votre propre iCloud, la recherche de magasins autour de vous si vous avez activé
+le rappel au supermarché, et, si votre appareil ne traite pas la dictée localement, la
 reconnaissance vocale. La politique de confidentialité d'Apple s'y applique.</p>
 
 <h2>Les suggestions de recettes naissent sur l'appareil</h2>

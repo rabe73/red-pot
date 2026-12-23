@@ -34,19 +34,49 @@ ese hogar.</p>
       <td>Añadir artículos por voz</td>
       <td>No, si el dispositivo procesa el dictado localmente</td></tr>
   <tr><td>Ubicación</td>
-      <td>Recordatorio al entrar en un supermercado</td>
-      <td>No — la evaluación ocurre en el dispositivo</td></tr>
+      <td>Recordatorio al entrar en un supermercado; desactivado hasta que usted lo active</td>
+      <td>Solo como pregunta a Mapas de Apple: qué tiendas hay en los alrededores</td></tr>
+  <tr><td>Movimiento y forma física</td>
+      <td>Distinguir si entra en la tienda o si solo pasa en tren o en coche</td>
+      <td>No</td></tr>
   <tr><td>Cámara</td>
-      <td>Capturar el tique de caja</td>
+      <td>Capturar tiques de caja y folletos de ofertas</td>
       <td>No — el reconocimiento ocurre en el dispositivo</td></tr>
   <tr><td>Contactos</td>
-      <td>Invitar a miembros del hogar</td>
+      <td>Completar los nombres de los miembros del hogar al escribir</td>
       <td>No</td></tr>
+  <tr><td>Calendario (solo añadir)</td>
+      <td>Anotar en su calendario un evento que usted organiza</td>
+      <td>No — Red Pot no lee su calendario</td></tr>
+  <tr><td>Fotos (selección)</td>
+      <td>Leer un tique o un folleto ya fotografiado; añadir fotos a un evento</td>
+      <td>Tique y folleto, no; de un evento, solo las fotos elegidas, al iCloud del anfitrión</td></tr>
 </table>
 </div>
 
 <p>Todos los permisos son opcionales. La aplicación sigue siendo plenamente
 utilizable sin ellos; la voz y el escaneo son atajos, no requisitos.</p>
+
+<h2>Eventos</h2>
+
+<p>Cuando usted organiza un evento, este se encuentra en su iCloud y se comparte
+con las personas que invita — como un hogar compartido. Las fotos ocupan su
+almacenamiento de iCloud. El proveedor no ve nada de ello.</p>
+
+<p>Los invitados pueden indicar sus intolerancias; el anfitrión también puede
+anotarlas para quienes no tienen la aplicación. Se cuentan <strong>sin
+nombre</strong> y se borran después del evento. En un grupo pequeño aún se puede
+adivinar quién ha indicado qué; la aplicación lo dice en la misma pantalla.</p>
+
+<p><strong>La página web para invitados sin dispositivo Apple.</strong> Si el
+anfitrión comparte un evento de esta forma, su dispositivo escribe una copia
+cifrada — ocasión, fecha, platos, tareas, quién trae qué y las fotos más
+recientes; sin lista de invitados, sin comentarios, sin intolerancias — en la
+base de datos pública de CloudKit de Apple. La clave está solo en el enlace,
+detrás de la «#», y nunca se transmite a red-pot.de. Quien abre el enlace carga
+la copia desde Apple y la descifra en su propio navegador; Apple y red-pot.de
+conocen entonces la dirección IP, pero no el contenido. El anfitrión puede
+retirar la copia en cualquier momento o invalidar todos los enlaces a la vez.</p>
 
 <h2>Ninguna conexión hacia fuera</h2>
 
@@ -61,7 +91,8 @@ ni lista de la compra, ni despensa, ni ubicación. Su navegador ya había cargad
 esa misma página segundos antes.</p>
 
 <p>Lo demás que sale del dispositivo va exclusivamente a Apple: la sincronización a
-través de su propio iCloud y, si su dispositivo no procesa el dictado
+través de su propio iCloud, la búsqueda de tiendas a su alrededor si ha activado
+el recordatorio del supermercado, y, si su dispositivo no procesa el dictado
 localmente, el reconocimiento de voz. Para ello se aplica la política de
 privacidad de Apple.</p>
 
