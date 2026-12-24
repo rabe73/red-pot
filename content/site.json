@@ -115,6 +115,6 @@
       "construction": "Red&nbsp;Pot è in costruzione. L’app non è ancora disponibile e nemmeno questo sito è finito."
     }
   },
-  "underConstruction": true,
+  "underConstruction": false,
   "_underConstruction": "One switch, two effects: it shows the banner on every page and adds <meta name=\"robots\" content=\"noindex\">. A site describing an app nobody can download yet should say so on the privacy and imprint pages too, not only on the front page -- those are the ones that look most like a finished product. And a half-written page indexed now outranks the finished one later. Set it to false on launch day; nothing else changes."
 }
