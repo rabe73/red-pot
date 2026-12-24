@@ -224,11 +224,12 @@ function list(words, slots) {
     li.appendChild(element("strong", slot.title));
     if (slot.by && slot.assigned) {
       // The organiser wrote the name on it; nobody has promised it yet.
-      li.appendChild(element("span", " — " + say(words, "assigned", slot.by), "open"));
+      li.appendChild(element("span", " — " + (slot.dish ? slot.dish + " · " : "") + say(words, "assigned", slot.by), "open"));
     } else if (slot.by) {
       li.appendChild(element("span", " — " + say(words, "brings", slot.by) + (slot.dish ? ": " + slot.dish : "")));
     } else {
-      li.appendChild(element("span", " — " + words.open, "open"));
+      // Planned by the host, and nobody has it yet (red-pot-app, ADR 0541).
+      li.appendChild(element("span", " — " + (slot.dish ? slot.dish + " · " : "") + words.open, "open"));
     }
     ul.appendChild(li);
   }
