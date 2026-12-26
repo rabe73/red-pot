@@ -125,3 +125,22 @@ footer { border-top: 1px solid var(--rule); padding-top: 1.25rem; padding-bottom
   font-size: .9rem; line-height: 1.4; text-align: center;
   padding: .55rem 1.25rem;
 }
+
+/* The cookbook, first thing under the opening line: the cover is the picture,
+   and both it and the button open the same PDF. Beside each other where there
+   is room, one above the other on a phone. */
+.kochbuch {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.75rem;
+  margin: 2rem 0 2.5rem; padding: 1.25rem;
+  border: 1px solid var(--rule); border-radius: .9rem;
+}
+.kochbuch > a { flex: 0 1 15rem; margin: 0 auto; }
+.kochbuch img { display: block; width: 100%; height: auto; border-radius: .4rem; box-shadow: 0 .4rem 1.4rem rgb(0 0 0 / .22); }
+.kochbuch > div { flex: 1 1 15rem; }
+.kochbuch h2 { margin-top: 0; }
+.kochbuch .titel { font-size: 1.35rem; line-height: 1.25; font-weight: 700; color: var(--accent); margin: 0 0 .5rem; }
+.knopf {
+  display: inline-block; padding: .6rem 1.1rem; border-radius: .6rem;
+  background: #d4101a; color: #fef2e2; text-decoration: none; font-weight: 600;
+}
+.knopf:hover, .knopf:focus-visible { color: #fff; text-decoration: underline; }
