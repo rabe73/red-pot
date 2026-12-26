@@ -17,7 +17,7 @@ theme/
 brand/               the icon, and where its colours come from
 assets/              generated images — do not edit by hand
 assets/kochbuch/     the cookbook PDFs, one per language; built in the app repository
-                     (dist/kochbuch/pdf.py) and copied here — do not edit by hand
+                     (tools/kochbuch/pdf.py) and copied here — do not edit by hand
 build.py             wraps fragments, writes dist/
 tools/checkhtml.py   fails on malformed HTML
 tools/makeicons.py   regenerates assets/ from brand/ (needs Pillow)
