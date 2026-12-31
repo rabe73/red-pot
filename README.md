@@ -16,7 +16,7 @@ theme/
 └── style.css
 brand/               the icon, and where its colours come from
 assets/              generated images — do not edit by hand
-assets/kochbuch/     the cookbook PDFs, three volumes in five languages; built in the app repository
+assets/kochbuch/     the cookbook PDFs, eight volumes in five languages; built in the app repository
                      (tools/kochbuch/pdf.py) and copied here — do not edit by hand
 build.py             wraps fragments, writes dist/
 tools/checkhtml.py   fails on malformed HTML
